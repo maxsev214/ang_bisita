@@ -1,6 +1,8 @@
 /**
  * Accolades: filmstrip drag + nominee still preview
  */
+import { assetUrl } from "./assetUrl.js";
+
 export function initAccolades() {
   initFilmstrip();
   initNomineeWall();
@@ -63,7 +65,7 @@ function initNomineeWall() {
 
     items.forEach((el) => el.classList.toggle("is-active", el === item));
     stage.classList.add("is-lit");
-    img.src = src;
+    img.src = assetUrl(src);
     img.alt = credit ? `${label} — ${credit}` : label;
   };
 
