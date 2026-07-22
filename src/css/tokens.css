@@ -1,0 +1,88 @@
+/* Design tokens — Ang Bisita cinematic palette */
+:root {
+  /* Surfaces */
+  --color-ink: #0c0a08;
+  --color-charcoal: #161210;
+  --color-smoke: #2a241c;
+  --color-ash: #4a4238;
+
+  /* Brand */
+  --color-bronze: #a17338;
+  --color-bronze-light: #c49a5c;
+  --color-cream: #fcfdad;
+  --color-cream-muted: #e8e4c4;
+  --color-ember: #c45a2a;
+  --color-ember-deep: #8b3a1a;
+
+  /* Text */
+  --color-text: #ebe6dc;
+  --color-text-muted: #a89f90;
+  --color-text-dim: #6e665a;
+
+  /* UI */
+  --color-border: rgba(161, 115, 56, 0.35);
+  --color-overlay: rgba(12, 10, 8, 0.55);
+  --color-overlay-heavy: rgba(12, 10, 8, 0.72);
+  --color-focus: #fcfdad;
+
+  /* Typography */
+  --font-display: "SteelworksVintage", Georgia, serif;
+  --font-editorial: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-ui: "DM Sans", system-ui, sans-serif;
+
+  --text-xs: clamp(0.75rem, 0.7rem + 0.2vw, 0.8125rem);
+  --text-sm: clamp(0.875rem, 0.82rem + 0.25vw, 0.9375rem);
+  --text-base: clamp(1rem, 0.95rem + 0.3vw, 1.125rem);
+  --text-lg: clamp(1.125rem, 1.05rem + 0.4vw, 1.25rem);
+  --text-xl: clamp(1.35rem, 1.15rem + 0.8vw, 1.75rem);
+  --text-2xl: clamp(1.75rem, 1.4rem + 1.4vw, 2.5rem);
+  --text-3xl: clamp(2.25rem, 1.6rem + 2.5vw, 3.5rem);
+  --text-hero: clamp(3.25rem, 2rem + 6vw, 7.5rem);
+
+  --leading-tight: 1.15;
+  --leading-snug: 1.35;
+  --leading-body: 1.65;
+
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-9: 6rem;
+  --space-10: 8rem;
+
+  --section-pad-y: clamp(4rem, 6vw, 7rem);
+  --container: min(1120px, calc(100% - 2.5rem));
+  --container-narrow: min(720px, calc(100% - 2.5rem));
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --duration-fast: 180ms;
+  --duration: 320ms;
+  --duration-slow: 700ms;
+
+  /* Effects */
+  --grain-opacity: 0.06;
+  --vignette-strength: 0.45;
+  --letterbox-ratio: 2.39 / 1;
+
+  --nav-height: 4.25rem;
+  --z-nav: 100;
+  --z-grain: 90;
+  --z-overlay: 2;
+}
+
+@font-face {
+  font-family: "SteelworksVintage";
+  src:
+    url("/fonts/SteelworksVintageDemo.woff2") format("woff2"),
+    url("/fonts/SteelworksVintageDemo.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}

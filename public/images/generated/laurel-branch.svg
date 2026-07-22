@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 120" fill="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d4a85c"/>
+      <stop offset="55%" stop-color="#a17338"/>
+      <stop offset="100%" stop-color="#6e4a22"/>
+    </linearGradient>
+  </defs>
+  <g>
+    <path
+      d="M48 112 C30 98 16 78 14 54 C12 34 22 18 36 16"
+      stroke="url(#leaf)"
+      stroke-width="1.8"
+      stroke-linecap="round"
+      fill="none"
+      opacity="0.95"
+    />
+    <g fill="url(#leaf)">
+      <ellipse cx="34" cy="20" rx="9" ry="3.2" transform="rotate(-55 34 20)"/>
+      <ellipse cx="28" cy="28" rx="9.5" ry="3.3" transform="rotate(-48 28 28)"/>
+      <ellipse cx="24" cy="37" rx="10" ry="3.4" transform="rotate(-40 24 37)"/>
+      <ellipse cx="21" cy="47" rx="10.5" ry="3.5" transform="rotate(-32 21 47)"/>
+      <ellipse cx="20" cy="58" rx="11" ry="3.6" transform="rotate(-22 20 58)"/>
+      <ellipse cx="22" cy="69" rx="11" ry="3.6" transform="rotate(-12 22 69)"/>
+      <ellipse cx="26" cy="80" rx="10.5" ry="3.5" transform="rotate(-2 26 80)"/>
+      <ellipse cx="32" cy="90" rx="10" ry="3.4" transform="rotate(8 32 90)"/>
+      <ellipse cx="38" cy="99" rx="9.5" ry="3.3" transform="rotate(16 38 99)"/>
+      <ellipse cx="44" cy="107" rx="8.5" ry="3.1" transform="rotate(24 44 107)"/>
+      <ellipse cx="40" cy="26" rx="7.5" ry="2.6" transform="rotate(-50 40 26)" opacity="0.8"/>
+      <ellipse cx="34" cy="36" rx="8" ry="2.7" transform="rotate(-42 34 36)" opacity="0.8"/>
+      <ellipse cx="30" cy="47" rx="8.2" ry="2.8" transform="rotate(-33 30 47)" opacity="0.8"/>
+      <ellipse cx="29" cy="59" rx="8.5" ry="2.9" transform="rotate(-22 29 59)" opacity="0.8"/>
+      <ellipse cx="31" cy="71" rx="8.2" ry="2.8" transform="rotate(-10 31 71)" opacity="0.8"/>
+      <ellipse cx="35" cy="82" rx="8" ry="2.7" transform="rotate(2 35 82)" opacity="0.8"/>
+      <ellipse cx="41" cy="92" rx="7.5" ry="2.6" transform="rotate(12 41 92)" opacity="0.8"/>
+    </g>
+    <circle cx="36" cy="14" r="2.2" fill="#fcfdad"/>
+  </g>
+</svg>
