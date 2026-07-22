@@ -940,17 +940,26 @@
         </div>
         <div class="site-footer__bottom">
           <p data-i18n="footer.copy">Copyright © Ang Bisita · House of Lourd</p>
-          <p class="site-footer__meta">
-            <span data-i18n="footer.credit">Site by</span>
+          <div class="site-footer__meta">
             <a
-              class="site-footer__credit"
+              class="lab-credit"
               href="https://chopsuey.dev"
               rel="noopener noreferrer"
               target="_blank"
-              >chopsuey.dev</a
+              aria-label="Processed by chopsuey.dev"
             >
-            <span data-i18n="footer.loc"> · Manila, Philippines</span>
-          </p>
+              <span class="lab-credit__edge" aria-hidden="true"></span>
+              <span class="lab-credit__body">
+                <span class="lab-credit__label" data-i18n="footer.credit"
+                  >Processed by</span
+                >
+                <span class="lab-credit__mark">chopsuey.dev</span>
+              </span>
+              <span class="lab-credit__edge" aria-hidden="true"></span>
+              <span class="lab-credit__flare" aria-hidden="true"></span>
+            </a>
+            <p class="site-footer__loc" data-i18n="footer.loc">Manila, Philippines</p>
+          </div>
         </div>
       </div>
     </footer>

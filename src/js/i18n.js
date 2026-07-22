@@ -84,8 +84,8 @@ const strings = {
     "footer.cast": "Cast",
     "footer.contact": "Contact",
     "footer.copy": "Copyright © Ang Bisita · House of Lourd",
-    "footer.credit": "Site by",
-    "footer.loc": "· Manila, Philippines",
+    "footer.credit": "Processed by",
+    "footer.loc": "Manila, Philippines",
   },
 
   fil: {
@@ -167,8 +167,8 @@ const strings = {
     "footer.cast": "Tauhan",
     "footer.contact": "Makipag-ugnayan",
     "footer.copy": "Copyright © Ang Bisita · House of Lourd",
-    "footer.credit": "Gawa ng",
-    "footer.loc": "· Maynila, Pilipinas",
+    "footer.credit": "Pinroseso ng",
+    "footer.loc": "Maynila, Pilipinas",
   },
 };
 
