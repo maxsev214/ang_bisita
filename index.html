@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -9,18 +9,38 @@
       content="Within a quiet household, a mother moves through her day with ritual precision — until unannounced visitors arrive. Ang Bisita, a short film by Lourd Stan Sevilla / House of Lourd."
     />
     <meta name="author" content="House of Lourd / Lourd Stan Sevilla" />
+    <link rel="canonical" href="https://maxsev214.github.io/ang_bisita/" />
+
     <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Ang Bisita" />
+    <meta property="og:locale" content="en_PH" />
+    <meta property="og:url" content="https://maxsev214.github.io/ang_bisita/" />
     <meta property="og:title" content="Ang Bisita" />
     <meta
       property="og:description"
       content="Within a quiet household, a mother moves through her day with ritual precision. Her routine is broken by a series of unannounced visitors."
     />
-    <meta property="og:image" content="/images/angbisitaposter.jpg" />
+    <meta
+      property="og:image"
+      content="https://maxsev214.github.io/ang_bisita/images/angbisitaposter.jpg"
+    />
+    <meta property="og:image:alt" content="Ang Bisita film poster" />
     <meta
       property="og:see_also"
       content="https://www.facebook.com/profile.php?id=61583352252414"
     />
+
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Ang Bisita" />
+    <meta
+      name="twitter:description"
+      content="Within a quiet household, a mother moves through her day with ritual precision. Her routine is broken by a series of unannounced visitors."
+    />
+    <meta
+      name="twitter:image"
+      content="https://maxsev214.github.io/ang_bisita/images/angbisitaposter.jpg"
+    />
+
     <meta name="theme-color" content="#0c0a08" />
     <link
       rel="me"
@@ -34,6 +54,42 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="/src/css/main.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Movie",
+        "name": "Ang Bisita",
+        "alternateName": "The Visitor",
+        "url": "https://maxsev214.github.io/ang_bisita/",
+        "image": "https://maxsev214.github.io/ang_bisita/images/angbisitaposter.jpg",
+        "description": "Within a quiet household, a mother moves through her day with ritual precision — until unannounced visitors arrive.",
+        "dateCreated": "2025",
+        "inLanguage": "fil",
+        "genre": ["Drama", "Psychological"],
+        "countryOfOrigin": "PH",
+        "director": {
+          "@type": "Person",
+          "name": "Lourd Stan Sevilla"
+        },
+        "productionCompany": {
+          "@type": "Organization",
+          "name": "House of Lourd"
+        },
+        "actor": [
+          { "@type": "Person", "name": "Ruby De Leon" },
+          { "@type": "Person", "name": "Levince Sotto" }
+        ],
+        "trailer": {
+          "@type": "VideoObject",
+          "name": "Ang Bisita — Trailer",
+          "contentUrl": "https://maxsev214.github.io/ang_bisita/video/trailer_ang_bisita.mp4",
+          "thumbnailUrl": "https://maxsev214.github.io/ang_bisita/images/angbisitaposter.jpg"
+        },
+        "sameAs": [
+          "https://www.facebook.com/profile.php?id=61583352252414"
+        ]
+      }
+    </script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -50,17 +106,36 @@
             aria-controls="site-nav-links"
             data-nav-toggle
           >
-            <span class="sr-only">Menu</span>
+            <span class="sr-only" data-i18n="nav.menu">Menu</span>
             <span class="site-nav__toggle-bars" aria-hidden="true"></span>
           </button>
           <ul class="site-nav__links" id="site-nav-links" data-nav-links>
-            <li><a href="#home" data-nav-link>Home</a></li>
-            <li><a href="#story" data-nav-link>Story</a></li>
-            <li><a href="#accolades" data-nav-link>Accolades</a></li>
-            <li><a href="#trailer" data-nav-link>Trailer</a></li>
-            <li><a href="#cast" data-nav-link>Cast</a></li>
-            <li><a href="#bts" data-nav-link>BTS</a></li>
-            <li><a href="#contact" data-nav-link>Contact</a></li>
+            <li><a href="#home" data-nav-link data-i18n="nav.home">Home</a></li>
+            <li><a href="#story" data-nav-link data-i18n="nav.story">Story</a></li>
+            <li>
+              <a href="#accolades" data-nav-link data-i18n="nav.accolades">Accolades</a>
+            </li>
+            <li>
+              <a href="#trailer" data-nav-link data-i18n="nav.trailer">Trailer</a>
+            </li>
+            <li><a href="#cast" data-nav-link data-i18n="nav.cast">Cast</a></li>
+            <li><a href="#bts" data-nav-link data-i18n="nav.bts">BTS</a></li>
+            <li>
+              <a href="#house" data-nav-link data-i18n="nav.house">House of Lourd</a>
+            </li>
+            <li>
+              <a href="#contact" data-nav-link data-i18n="nav.contact">Contact</a>
+            </li>
+            <li>
+              <button
+                type="button"
+                class="site-nav__lang"
+                data-lang-toggle
+                aria-label="Switch language"
+              >
+                Filipino
+              </button>
+            </li>
           </ul>
         </div>
       </nav>
@@ -82,12 +157,20 @@
         </div>
         <div class="hero__overlay" aria-hidden="true"></div>
         <div class="hero__content">
-          <span class="hero__presents">House of Lourd presents</span>
+          <span class="hero__presents" data-i18n="hero.presents"
+            >House of Lourd presents</span
+          >
           <h1 class="hero__title">Ang Bisita</h1>
-          <p class="hero__credit">Maiksing Pelikula ni Lourd Stan Sevilla</p>
+          <p class="hero__credit" data-i18n="hero.credit">
+            Maiksing Pelikula ni Lourd Stan Sevilla
+          </p>
           <div class="hero__actions btn-group">
-            <a class="btn btn--primary" href="#trailer">Watch Trailer</a>
-            <a class="btn btn--ghost" href="#story">Enter the story</a>
+            <a class="btn btn--primary" href="#trailer" data-i18n="hero.cta.trailer"
+              >Watch Trailer</a
+            >
+            <a class="btn btn--ghost" href="#story" data-i18n="hero.cta.story"
+              >Enter the story</a
+            >
           </div>
         </div>
       </section>
@@ -96,22 +179,42 @@
         <div class="container">
           <div class="story__grid reveal">
             <div class="story__copy">
-              <span class="section__eyebrow">About the film</span>
-              <h2 class="section__title">Story</h2>
-              <h3>Synopsis</h3>
-              <p>
+              <span class="section__eyebrow" data-i18n="story.eyebrow"
+                >About the film</span
+              >
+              <h2 class="section__title" data-i18n="story.title">Story</h2>
+              <dl class="film-facts" aria-label="Film details">
+                <div>
+                  <dt data-i18n="facts.year">Year</dt>
+                  <dd>2025</dd>
+                </div>
+                <div>
+                  <dt data-i18n="facts.runtime">Runtime</dt>
+                  <dd data-i18n="facts.runtime.value">Short film</dd>
+                </div>
+                <div>
+                  <dt data-i18n="facts.language">Language</dt>
+                  <dd data-i18n="facts.language.value">Filipino</dd>
+                </div>
+                <div>
+                  <dt data-i18n="facts.genre">Genre</dt>
+                  <dd data-i18n="facts.genre.value">Psychological drama</dd>
+                </div>
+              </dl>
+              <h3 data-i18n="story.synopsis">Synopsis</h3>
+              <p data-i18n="story.p1">
                 Within a quiet household, a mother moves through her day with
                 ritual precision. Her routine is broken by a series of unannounced
                 visitors, each leaving a mark on her space, her thoughts, her
                 composure.
               </p>
-              <p>
+              <p data-i18n="story.p2">
                 The day begins in ordinary light, but each arrival grows heavier —
                 pressing on her until she reaches a breaking point, blurring the
                 line between reality and the unseen forces she struggles with.
               </p>
-              <h3>Director's Statement</h3>
-              <p>
+              <h3 data-i18n="story.director">Director's Statement</h3>
+              <p data-i18n="story.director.p">
                 This film is my attempt to understand my mother: her habits, her
                 eccentricities, and the struggles I grew up witnessing but never
                 fully grasped. The “Bisitas” are my way of giving form to the
@@ -143,7 +246,9 @@
         <div class="container">
           <div class="reveal">
             <header class="accolades__header">
-              <span class="section__eyebrow">Recognition</span>
+              <span class="section__eyebrow" data-i18n="accolades.eyebrow"
+                >Recognition</span
+              >
               <div class="accolades__crest">
                 <img
                   class="accolades__wreath"
@@ -153,7 +258,9 @@
                   height="466"
                   decoding="async"
                 />
-                <h2 class="section__title accolades__title">Accolades</h2>
+                <h2 class="section__title accolades__title" data-i18n="accolades.title">
+                  Accolades
+                </h2>
               </div>
               <ul class="accolades__tally" aria-label="Award summary">
                 <li>
@@ -185,7 +292,7 @@
                     </svg>
                   </span>
                   <strong>5</strong>
-                  Wins
+                  <span data-i18n="accolades.wins">Wins</span>
                 </li>
                 <li>
                   <span class="accolades__tally-icon" aria-hidden="true">
@@ -211,7 +318,7 @@
                     </svg>
                   </span>
                   <strong>6</strong>
-                  Nominations
+                  <span data-i18n="accolades.noms">Nominations</span>
                 </li>
                 <li>
                   <span class="accolades__tally-icon" aria-hidden="true">
@@ -234,7 +341,7 @@
                     </svg>
                   </span>
                   <strong>2</strong>
-                  Festivals
+                  <span data-i18n="accolades.fests">Festivals</span>
                 </li>
               </ul>
             </header>
@@ -296,7 +403,7 @@
                 <figcaption>
                   <span>Winner</span>
                   Best Actress
-                  <em>Ruby Daleon as Mother</em>
+                  <em>Ruby De Leon as Mother</em>
                 </figcaption>
               </figure>
               <figure class="accolades__cell">
@@ -311,7 +418,7 @@
                 <figcaption>
                   <span>Winner</span>
                   Best Cinematography
-                  <em>Angelo Oliveria</em>
+                  <em>Angelo Olivaria</em>
                 </figcaption>
               </figure>
               <figure class="accolades__cell">
@@ -536,8 +643,12 @@
       <section class="section trailer" id="trailer">
         <div class="container">
           <div class="reveal">
-            <span class="section__eyebrow section__eyebrow--center">Preview</span>
-            <h2 class="section__title section__title--center">Trailer</h2>
+            <span class="section__eyebrow section__eyebrow--center" data-i18n="trailer.eyebrow"
+              >Preview</span
+            >
+            <h2 class="section__title section__title--center" data-i18n="trailer.title">
+              Trailer
+            </h2>
             <div class="trailer__frame" data-trailer>
               <video
                 class="trailer__video"
@@ -553,6 +664,7 @@
                 class="trailer__play"
                 type="button"
                 data-trailer-play
+                data-i18n-aria="trailer.play"
                 aria-label="Play trailer"
               >
                 <span class="trailer__play-icon" aria-hidden="true">
@@ -569,8 +681,12 @@
       <section class="section credits" id="cast">
         <div class="container">
           <div class="reveal">
-            <span class="section__eyebrow section__eyebrow--center">End titles</span>
-            <h2 class="section__title section__title--center">Cast &amp; Crew</h2>
+            <span class="section__eyebrow section__eyebrow--center" data-i18n="cast.eyebrow"
+              >End titles</span
+            >
+            <h2 class="section__title section__title--center" data-i18n="cast.title">
+              Cast &amp; Crew
+            </h2>
             <div class="credits__stage" aria-live="polite">
               <div class="credits__scroll" data-credits-scroll>
                 <div class="credits__block">
@@ -666,7 +782,7 @@
               </div>
             </div>
             <div class="credits__controls">
-              <button class="credits__toggle" type="button" data-credits-toggle>
+              <button class="credits__toggle" type="button" data-credits-toggle data-i18n="cast.pause">
                 Pause credits
               </button>
             </div>
@@ -679,10 +795,14 @@
         <div class="container">
           <div class="reveal">
             <header class="bts__header">
-              <span class="section__eyebrow section__eyebrow--center">Production</span>
-              <h2 class="section__title section__title--center">Behind the Scenes</h2>
-              <p class="bts__lede">
-                A camera-roll from set — stills from the making of Ang Bisita.
+              <span class="section__eyebrow section__eyebrow--center" data-i18n="bts.eyebrow"
+                >Production</span
+              >
+              <h2 class="section__title section__title--center" data-i18n="bts.title">
+                Behind the Scenes
+              </h2>
+              <p class="bts__lede" data-i18n="bts.lede">
+                Stills from the making of Ang Bisita.
               </p>
             </header>
 
@@ -714,10 +834,10 @@
               </div>
 
               <div class="bts__controls">
-                <button type="button" data-bts-prev aria-label="Previous still">
+                <button type="button" data-bts-prev data-i18n="bts.prev" aria-label="Previous still">
                   ← Prev
                 </button>
-                <button type="button" data-bts-next aria-label="Next still">
+                <button type="button" data-bts-next data-i18n="bts.next" aria-label="Next still">
                   Next →
                 </button>
               </div>
@@ -741,29 +861,62 @@
         </div>
 
         <dialog class="bts__lightbox" data-bts-lightbox aria-label="Still preview">
-          <button type="button" class="bts__lightbox-close" data-bts-close aria-label="Close">
+          <button
+            type="button"
+            class="bts__lightbox-close"
+            data-bts-close
+            data-i18n="bts.close"
+            aria-label="Close"
+          >
             Close
           </button>
           <img data-bts-lightbox-img alt="" />
         </dialog>
       </section>
 
+      <section class="section house" id="house">
+        <div class="container">
+          <div class="reveal house__panel">
+            <span class="section__eyebrow" data-i18n="house.eyebrow">Presented by</span>
+            <h2 class="house__mark" data-i18n="house.title">House of Lourd</h2>
+            <p class="house__body" data-i18n="house.body">
+              House of Lourd presents Ang Bisita — a short film by Lourd Stan
+              Sevilla.
+            </p>
+            <a
+              class="btn btn--ghost"
+              href="https://www.facebook.com/profile.php?id=61583352252414"
+              rel="noopener noreferrer"
+              target="_blank"
+              data-i18n="house.cta"
+            >
+              Follow on Facebook
+            </a>
+          </div>
+        </div>
+      </section>
+
       <section class="section contact" id="contact">
         <div class="container">
           <div class="reveal contact__panel">
-            <span class="section__eyebrow">Inquiries</span>
-            <h2 class="section__title">Interested? Let's talk</h2>
-            <p class="contact__lede">
+            <span class="section__eyebrow" data-i18n="contact.eyebrow">Inquiries</span>
+            <h2 class="section__title" data-i18n="contact.title">
+              Interested? Let's talk
+            </h2>
+            <p class="contact__lede" data-i18n="contact.lede">
               Festival programmers, collaborators, and press — message us on
               Facebook about Ang Bisita.
             </p>
-            <p class="contact__location">Manila, Philippines</p>
+            <p class="contact__location" data-i18n="contact.location">
+              Manila, Philippines
+            </p>
             <div class="contact__actions">
               <a
                 class="btn btn--primary"
                 href="https://m.me/61583352252414"
                 rel="noopener noreferrer"
                 target="_blank"
+                data-i18n="contact.messenger"
               >
                 Message on Messenger
               </a>
@@ -772,6 +925,7 @@
                 href="https://www.facebook.com/profile.php?id=61583352252414"
                 rel="noopener noreferrer"
                 target="_blank"
+                data-i18n="contact.facebook"
               >
                 Visit Facebook page
               </a>
@@ -786,23 +940,24 @@
         <div class="site-footer__top">
           <p class="site-footer__brand">Ang Bisita</p>
           <ul class="site-footer__links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#story">Story</a></li>
-            <li><a href="#trailer">Trailer</a></li>
-            <li><a href="#cast">Cast</a></li>
-            <li><a href="#contact">Contact</a></li>
+            <li><a href="#home" data-i18n="footer.home">Home</a></li>
+            <li><a href="#story" data-i18n="footer.story">Story</a></li>
+            <li><a href="#trailer" data-i18n="footer.trailer">Trailer</a></li>
+            <li><a href="#cast" data-i18n="footer.cast">Cast</a></li>
+            <li><a href="#contact" data-i18n="footer.contact">Contact</a></li>
           </ul>
         </div>
         <div class="site-footer__bottom">
-          <p>Copyright © Ang Bisita · House of Lourd</p>
+          <p data-i18n="footer.copy">Copyright © Ang Bisita · House of Lourd</p>
           <p>
             <a
               href="https://www.facebook.com/profile.php?id=61583352252414"
               rel="noopener noreferrer"
               target="_blank"
+              data-i18n="footer.facebook"
               >Facebook</a
             >
-            · Manila, Philippines
+            <span data-i18n="footer.loc"> · Manila, Philippines</span>
           </p>
         </div>
       </div>

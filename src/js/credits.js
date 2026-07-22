@@ -1,3 +1,5 @@
+import { t } from "./i18n.js";
+
 export function initCredits() {
   const scroll = document.querySelector("[data-credits-scroll]");
   const toggle = document.querySelector("[data-credits-toggle]");
@@ -11,11 +13,18 @@ export function initCredits() {
 
   let paused = false;
 
+  const syncLabel = () => {
+    toggle.textContent = paused ? t("cast.play") : t("cast.pause");
+    toggle.dataset.paused = paused ? "true" : "";
+  };
+
   toggle.addEventListener("click", () => {
     paused = !paused;
     scroll.classList.toggle("is-paused", paused);
-    toggle.textContent = paused ? "Play credits" : "Pause credits";
+    syncLabel();
   });
+
+  document.addEventListener("langchange", syncLabel);
 }
 
 export function initTrailer() {

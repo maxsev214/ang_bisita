@@ -1,24 +1,11 @@
 /**
  * BTS camera-roll: viewfinder stage + filmstrip thumbnails + lightbox
+ * Stills live only in src/assets/bts/ (Vite glob).
  */
 const bundled = import.meta.glob("../assets/bts/*.{png,jpg,jpeg,webp,JPG,JPEG,WEBP}", {
   eager: true,
   import: "default",
 });
-
-async function listPublicBts() {
-  try {
-    const res = await fetch("/images/bts/manifest.json", { cache: "no-store" });
-    if (!res.ok) return [];
-    const files = await res.json();
-    if (!Array.isArray(files)) return [];
-    return files
-      .filter((f) => typeof f === "string" && /\.(jpe?g|png|webp)$/i.test(f))
-      .map((f) => `/images/bts/${f.replace(/^.*[\\/]/, "")}`);
-  } catch {
-    return [];
-  }
-}
 
 function pad(n) {
   return String(n).padStart(2, "0");
@@ -44,30 +31,16 @@ export async function initBtsGallery() {
 
   if (!deck || !strip || !hero || !counter) return;
 
-  const seen = new Set();
-  const items = [];
-
-  Object.entries(bundled).forEach(([path, url]) => {
-    const name = path.split("/").pop() || "still";
-    if (seen.has(name.toLowerCase())) return;
-    seen.add(name.toLowerCase());
-    items.push({ url, name });
-  });
-
-  const publicUrls = await listPublicBts();
-  publicUrls.forEach((url) => {
-    const name = url.split("/").pop() || "still";
-    if (seen.has(name.toLowerCase())) return;
-    seen.add(name.toLowerCase());
-    items.push({ url, name });
-  });
-
-  items.sort((a, b) => a.name.localeCompare(b.name));
+  const items = Object.entries(bundled)
+    .map(([path, url]) => ({
+      url,
+      name: path.split("/").pop() || "still",
+    }))
+    .sort((a, b) => a.name.localeCompare(b.name));
 
   if (!items.length) {
     if (hint) {
-      hint.innerHTML =
-        `No stills yet — drop photos in <code>src/assets/bts/</code> or <code>public/images/bts/</code>.`;
+      hint.innerHTML = `No stills yet — drop photos in <code>src/assets/bts/</code>.`;
     }
     return;
   }
@@ -162,9 +135,12 @@ export async function initBtsGallery() {
     if (e.key === "Escape") closeLightbox();
   });
 
-  if (hint) {
-    hint.innerHTML = `${items.length} frames on the roll · click the viewfinder to enlarge · <a href="https://www.facebook.com/profile.php?id=61583352252414" rel="noopener noreferrer" target="_blank">Facebook</a>`;
-  }
+  const updateHint = () => {
+    if (!hint) return;
+    hint.innerHTML = `${items.length} frames · <a href="https://www.facebook.com/profile.php?id=61583352252414" rel="noopener noreferrer" target="_blank">Facebook</a>`;
+  };
+  updateHint();
+  document.addEventListener("langchange", updateHint);
 
   show(0);
 }

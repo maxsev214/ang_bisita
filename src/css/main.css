@@ -360,6 +360,20 @@ button {
   color: var(--color-cream);
 }
 
+.site-nav__lang {
+  padding: 0.15rem 0;
+  font-size: var(--text-xs);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-bronze-light);
+  border-bottom: 1px solid transparent;
+}
+
+.site-nav__lang:hover {
+  color: var(--color-cream);
+  border-bottom-color: var(--color-bronze);
+}
+
 @media (max-width: 860px) {
   .site-nav__toggle {
     display: grid;
@@ -390,6 +404,12 @@ button {
   .site-nav__links a {
     padding: var(--space-3) var(--space-4);
     border-bottom: 1px solid rgba(161, 115, 56, 0.15);
+  }
+
+  .site-nav__lang {
+    align-self: flex-start;
+    margin: var(--space-3) var(--space-4) var(--space-2);
+    font-size: var(--text-sm);
   }
 }
 
@@ -518,6 +538,34 @@ button {
 
 .story__copy h3:first-of-type {
   margin-top: 0;
+}
+
+.film-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4) var(--space-6);
+  margin: 0 0 var(--space-6);
+  padding: var(--space-4) 0;
+  border-block: 1px solid var(--color-border);
+}
+
+.film-facts > div {
+  min-width: 5.5rem;
+}
+
+.film-facts dt {
+  margin: 0;
+  font-size: var(--text-xs);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-bronze);
+}
+
+.film-facts dd {
+  margin: var(--space-1) 0 0;
+  font-family: var(--font-editorial);
+  font-size: var(--text-sm);
+  color: var(--color-cream-muted);
 }
 
 .story__visual {
@@ -1578,6 +1626,38 @@ button {
   .bts__rec i {
     animation: none;
   }
+}
+
+/*---------------------------------------
+  House of Lourd
+-----------------------------------------*/
+.house {
+  background:
+    radial-gradient(ellipse 70% 50% at 50% 0%, rgba(161, 115, 56, 0.12), transparent 65%),
+    var(--color-charcoal);
+  border-block: 1px solid var(--color-border);
+  text-align: center;
+}
+
+.house__panel {
+  max-width: 32rem;
+  margin-inline: auto;
+}
+
+.house__mark {
+  margin: 0 0 var(--space-4);
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 1.4rem + 2.5vw, 3.25rem);
+  letter-spacing: 0.04em;
+  color: var(--color-cream);
+}
+
+.house__body {
+  margin: 0 0 var(--space-6);
+  font-family: var(--font-editorial);
+  font-size: var(--text-lg);
+  color: var(--color-cream-muted);
+  line-height: var(--leading-snug);
 }
 
 /*---------------------------------------

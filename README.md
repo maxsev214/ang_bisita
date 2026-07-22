@@ -39,10 +39,12 @@ After the first push, confirm **Settings → Pages → Source = GitHub Actions**
 | `public/video/trailer_ang_bisita.mp4` | Hero loop + trailer |
 | `public/images/angbisitaposter.jpg` | Poster / OG |
 | `public/images/synopsis1.jpg` | Story still |
-| `src/assets/bts/` | Drop BTS photos here (auto-included) |
+| `src/assets/bts/` | BTS photos (single source — auto-included) |
 | `public/fonts/SteelworksVintageDemo.*` | Title display face |
 
 ## Notes
 
 - Accolades reflect SineOmni 2025 + KISAPMATA 2026.
 - Inquiries go through Facebook Messenger (`m.me` link in the Contact section).
+- Open Graph / Twitter images use absolute production URLs (`https://maxsev214.github.io/ang_bisita/...`).
+- Language toggle: English / Filipino (persisted in `localStorage`).
