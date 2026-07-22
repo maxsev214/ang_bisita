@@ -1727,6 +1727,22 @@ button {
   color: var(--color-cream);
 }
 
+.site-footer__meta {
+  margin: 0;
+}
+
+.site-footer__credit {
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--color-bronze-light);
+  border-bottom: 1px solid rgba(196, 154, 92, 0.45);
+}
+
+.site-footer__credit:hover {
+  color: var(--color-cream);
+  border-bottom-color: var(--color-cream);
+}
+
 /*---------------------------------------
   Reveal on scroll
 -----------------------------------------*/
